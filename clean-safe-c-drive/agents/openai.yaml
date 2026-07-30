@@ -1,0 +1,7 @@
+interface:
+  display_name: "安全清理 C 盘"
+  short_description: "只清理白名单缓存，保留个人与系统数据"
+  default_prompt: "Use $clean-safe-c-drive to clean only safe category-1 files from drive C and report reclaimed space."
+
+policy:
+  allow_implicit_invocation: true
