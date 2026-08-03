@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文发明专利撰写"
+  short_description: "从技术资料到权利要求书和说明书的中文发明专利撰写与审查"
+  default_prompt: "Use $chinese-invention-patent-drafting to turn my technical materials into a Chinese invention patent draft."
